@@ -6,11 +6,13 @@ import Bookings from "./pages/Bookings";
 import Services from "./pages/Services";
 import Organizations from "./pages/Organizations";
 import PrivateRoute from "./components/PrivateRoute";
+import Header from "./components/Header";
 
 function App() {
     return (
         <AuthProvider>
             <BrowserRouter>
+                <Header />
                 <Routes>
                     <Route path="/" element={<Login />} />
 
